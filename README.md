@@ -29,24 +29,7 @@ My progress through the Udemy course **"100 Days of Code: The Complete Python Pr
 | 35 | [Rain alert](day-35-rain-alert) | OpenWeatherMap API, API keys |
 | 36 | [Stock news alert](day-36-stock-news-alert) | Stock price and news APIs, email alert |
 
-## Running the projects
 
-Each folder is a separate project. Open it and run `main.py`:
-
-```bash
-cd day-20-snake-game
-python main.py
 ```
 
-Some projects use extra packages (for example `pandas`, `requests`). Install them with:
 
-```bash
-pip install pandas requests
-```
-
-### Projects that need passwords or API keys
-
-The email and API projects (days 32–36) read their passwords and keys from a file called `config.py`. That file is **not** in this repository. To run one of these projects:
-
-1. Copy `config_example.py` in the project folder and rename the copy to `config.py`.
-2. Fill in your own email, app password and/or API keys.
